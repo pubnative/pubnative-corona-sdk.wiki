@@ -24,7 +24,7 @@ The Corona iOS Plugin Interstitial has **3 main methods**:
 ```lua
 load("<APP_TOKEN>", "<PLACEMENT>", listener)
 ```
-Method for loading the Interstitial data in the background. **`listener`** - this is a function which called from Interstitial when it's loaded.
+Method for loading the Interstitial data in the background. **`listener`** is a function which called from Interstitial when it's loaded.
 
 **2.** 
 ```lua
