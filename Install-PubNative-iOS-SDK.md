@@ -1,4 +1,4 @@
-[Download](https://github.com/pubnative/pubnative-ios-sdk) and install the PubNative iOS SDK as described in [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Install-PubNative-iOS-SDK).
+[Download](https://github.com/pubnative/pubnative-ios-sdk/releases) and install the PubNative iOS SDK as described in [here](https://github.com/pubnative/pubnative-ios-sdk/wiki/Install-PubNative-iOS-SDK).
 
 **Important Note:** PubNative iOS SDK supports iOS 8.0 and up. Full-featured SDK supports iOS 9.0 and up.
 
