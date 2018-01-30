@@ -10,7 +10,7 @@ If you do not want to get the whole example application, you can simply get the 
 
 Now you can include plugin into Lua by
 
-```shell
+```lua
 local interstitial = require( "plugin.pubnative.interstitial")
 ```
 
@@ -21,50 +21,50 @@ This will allow you use plugin inside of Lua code.
 The Corona iOS Plugin Interstitial has **3 main methods**:
 
 **1.** 
-```shell
+```lua
 load("<APP_TOKEN>", "<PLACEMENT>", listener)
 ```
-Method for loading the Interstitial data in the background. **`listener`** this is a function which called from Interstitial when it's loaded.
+Method for loading the Interstitial data in the background. **`listener`** - this is a function which called from Interstitial when it's loaded.
 
 **2.** 
-```shell
+```lua
 show()
 ```
 Method for showing the Interstitial on the screen. 
 
 **3.** 
-```shell
+```lua
 hide()
 ```
 Method for hiding the Interstitial from the screen. Normally, Interstitial will hide automatically after click on it.
 
 ### Helper Methods
 
-The Corona iOS Plugin Banner has **4 helper methods** also which should be called before `show()~. All of these methods are optional:
+The Corona iOS Plugin Banner has **4 helper methods**, which should be called before `show()~. All of these methods are optional:
 
 **1.** 
-```shell
+```lua
 setShowListener(listener)
 ```
-If you want to know when the Interstitial has shown, you can use this method. **`listener`** - function, which will be called from Interstitial Plugin.
+If you want to know when the Interstitial has shown, you can use this method. **`listener`** is a function, which will be called from Interstitial Plugin.
 
 **2.** 
-```shell
+```lua
 setHideListener(listener)
 ```
-If you want to know when the Interstitial hidden, you can use this method. **`listener`** - function, which will be called from Interstitial Plugin.
+If you want to know when the Interstitial hidden, you can use this method. **`listener`** is a function, which will be called from Interstitial Plugin.
 
 **3.** 
-```shell
+```lua
 setImpressionListener(listener)
 ```
-If you want to know when impression for the Interstitial will be detected, you can use this method. **`listener`** - function, which will be called from Interstitial Plugin.
+If you want to know when impression for the Interstitial will be detected, you can use this method. **`listener`**  is a function, which will be called from Interstitial Plugin.
 
 **4.** 
-```shell
+```lua
 setClickListener(listener)
 ```
-If you want to know when click for the Interstitial will be detected, you can use this method. **`listener`** - function, which will be called from Interstitial Plugin.
+If you want to know when click for the Interstitial will be detected, you can use this method. **`listener`** is a function, which will be called from Interstitial Plugin.
 
 ***
 **[<- Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)**
