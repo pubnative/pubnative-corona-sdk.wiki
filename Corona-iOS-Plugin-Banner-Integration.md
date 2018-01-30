@@ -24,7 +24,7 @@ The Corona iOS Plugin Banner has **3 main methods**:
 ```shell
 load("<APP_TOKEN>", "<PLACEMENT>", listener)
 ```
-Loads Banner data in the background. **`listener`** this is a function which called from Banner when it's loaded.
+Loads Banner data in the background. **`listener`** is a function which called from Banner when it's loaded.
 
 **2.** 
 ```shell
@@ -40,19 +40,19 @@ Method for hiding the banner from the screen.
 
 ### Helper Methods
 
-The Corona iOS Plugin Banner has **2 helper methods** also which should be called before `show(bannerPosition)~. Both of these methods are optional:
+The Corona iOS Plugin Banner has **2 helper methods**, which should be called before `show(bannerPosition)~. Both of these methods are optional:
 
 **1.** 
 ```shell
 setImpressionListener(listener)
 ```
-If you want to know when impression for the banner will be detected, you can use this method. **`listener`** - function, which will be called from Banner Plugin.
+If you want to know when impression for the banner will be detected, you can use this method. **`listener`** - is a function, which will be called from Banner Plugin.
 
 **2.** 
 ```shell
 setClickListener(listener)
 ```
-If you want to know when click for the banner will be detected, you can use this method. **`listener`** - function, which will be called from Banner Plugin.
+If you want to know when click for the banner will be detected, you can use this method. **`listener`** - is a function, which will be called from Banner Plugin.
 
 ***
 **[<- Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Corona iOS Plugin Interstitial Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-iOS-Plugin-Interstitial-Integration)**
