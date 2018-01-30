@@ -24,7 +24,7 @@ The Corona iOS Plugin Banner has **3 main methods**:
 ```lua
 load("<APP_TOKEN>", "<PLACEMENT>", listener)
 ```
-Loads Banner data in the background. **`listener`** - is a function which called from Banner when it's loaded.
+Method for loading Banner data in the background. **`listener`** - is a function which called from Banner when it's loaded.
 
 **2.** 
 ```lua
