@@ -1,6 +1,6 @@
 We already have an example of Corona Demo Application at GitHub and you can simply use it for your app. For that, clone [this project](https://github.com/pubnative/pubnative-corona-sdk/tree/master/demo/ios) and put it into your Corona iOS app folder:
 
-```shell
+```lua
 <YOUR_CORONA_APP_PROJECT>/ios/
 ```
 
