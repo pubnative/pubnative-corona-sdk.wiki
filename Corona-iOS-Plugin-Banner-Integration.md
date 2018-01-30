@@ -10,7 +10,7 @@ If you do not want to get the whole example application, you can simply get the 
 
 Now you can include plugin into Lua by
 
-```shell
+```lua
 local banner = require( "plugin.pubnative.banner")
 ```
 
@@ -21,19 +21,19 @@ This will allow you use plugin inside of Lua code.
 The Corona iOS Plugin Banner has **3 main methods**:
 
 **1.** 
-```shell
+```lua
 load("<APP_TOKEN>", "<PLACEMENT>", listener)
 ```
 Loads Banner data in the background. **`listener`** is a function which called from Banner when it's loaded.
 
 **2.** 
-```shell
+```lua
 show(bannerPosition)
 ```
 Method for showing the banner on the screen. **`bannerPosition`** is the desired position for the banner (Top or Bottom).
 
 **3.** 
-```shell
+```lua
 hide()
 ```
 Method for hiding the banner from the screen.
@@ -43,13 +43,13 @@ Method for hiding the banner from the screen.
 The Corona iOS Plugin Banner has **2 helper methods**, which should be called before `show(bannerPosition)~. Both of these methods are optional:
 
 **1.** 
-```shell
+```lua
 setImpressionListener(listener)
 ```
 If you want to know when impression for the banner will be detected, you can use this method. **`listener`** - is a function, which will be called from Banner Plugin.
 
 **2.** 
-```shell
+```lua
 setClickListener(listener)
 ```
 If you want to know when click for the banner will be detected, you can use this method. **`listener`** - is a function, which will be called from Banner Plugin.
