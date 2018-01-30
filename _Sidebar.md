@@ -1,4 +1,4 @@
-**[Home](https://github.com/pubnative/pubnative-ios-sdk/wiki)**
+**[Home](https://github.com/pubnative/pubnative-corona-sdk/wiki)**
 
 **iOS Integration**
 
