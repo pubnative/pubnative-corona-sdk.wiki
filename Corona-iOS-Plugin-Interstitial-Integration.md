@@ -40,7 +40,7 @@ Method for hiding the Interstitial from the screen. Normally, Interstitial will 
 
 ### Helper Methods
 
-The Corona iOS Plugin Banner has **4 helper methods**, which should be called before `show()~. All of these methods are optional:
+The Corona iOS Plugin Banner has **4 helper methods**, which should be called before `show()`. All of these methods are optional:
 
 **1.** 
 ```lua
