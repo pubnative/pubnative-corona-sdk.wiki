@@ -55,4 +55,4 @@ setClickListener(listener)
 If you want to know when click for the banner will be detected, you can use this method. **`listener`** - function, which will be called from Banner Plugin.
 
 ***
-**[<- Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Corona iOS Plugin Interstital Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-iOS-Plugin-Interstital-Integration)**
+**[<- Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Corona iOS Plugin Interstitial Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-iOS-Plugin-Interstitial-Integration)**
