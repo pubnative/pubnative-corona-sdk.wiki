@@ -4,4 +4,4 @@
 * A **Placement Name** configured in the PubNative Dashboard.
 
 ***
-**[<- iOS Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/iOS-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Install Pubnative iOS SDK](https://github.com/pubnative/pubnative-corona-sdk/wiki/Install-Pubnative-iOS-SDK)**
+**[<- iOS Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/iOS-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Install PubNative iOS SDK](https://github.com/pubnative/pubnative-corona-sdk/wiki/Install-PubNative-iOS-SDK)**
