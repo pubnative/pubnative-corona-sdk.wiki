@@ -24,7 +24,7 @@ The Corona iOS Plugin Banner has **3 main methods**:
 ```lua
 load("<APP_TOKEN>", "<PLACEMENT>", listener)
 ```
-Method for loading Banner data in the background. **`listener`** - is a function which called from Banner when it's loaded.
+Method for loading the Banner data in the background. **`listener`** is a function which called from Banner when it's loaded.
 
 **2.** 
 ```lua
@@ -46,13 +46,13 @@ The Corona iOS Plugin Banner has **2 helper methods**, which should be called be
 ```lua
 setImpressionListener(listener)
 ```
-If you want to know when impression for the Banner will be detected, you can use this method. **`listener`** - is a function, which will be called from Banner Plugin.
+If you want to know when impression for the Banner will be detected, you can use this method. **`listener`** is a function, which will be called from Banner Plugin.
 
 **2.** 
 ```lua
 setClickListener(listener)
 ```
-If you want to know when click for the Banner will be detected, you can use this method. **`listener`** - is a function, which will be called from Banner Plugin.
+If you want to know when click for the Banner will be detected, you can use this method. **`listener`** is a function, which will be called from Banner Plugin.
 
 ***
 **[<- Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Corona iOS Plugin Interstitial Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-iOS-Plugin-Interstitial-Integration)**
