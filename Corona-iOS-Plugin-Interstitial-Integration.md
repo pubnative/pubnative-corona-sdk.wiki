@@ -11,7 +11,7 @@ If you do not want to get the whole example application, you can simply get the 
 Now you can include plugin into Lua by
 
 ```lua
-local interstitial = require( "plugin.pubnative.interstitial")
+local interstitial = require("plugin.pubnative.interstitial")
 ```
 
 This will allow you use plugin inside of Lua code.
