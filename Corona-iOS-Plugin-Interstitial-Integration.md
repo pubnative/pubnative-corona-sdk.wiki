@@ -58,6 +58,7 @@ If you want to know when the Interstitial hidden, you can use this method. **`li
 ```lua
 setImpressionListener(listener)
 ```
+
 If you want to know when impression for the Interstitial will be detected, you can use this method. **`listener`**  is a function, which will be called from Interstitial Plugin.
 
 **4.** 
