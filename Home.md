@@ -9,7 +9,7 @@ This guide is intended for publishers who are interested in serving ads from Pub
 **PubNative Corona SDK Plugin** supports 2 platforms;
 
 * [iOS](https://github.com/pubnative/pubnative-corona-sdk/wiki/iOS-Integration)
-* Android (Coming soon...)
+* [Android](https://github.com/pubnative/pubnative-corona-sdk/wiki/Android-Integration)
 
 ***
 **[-> iOS Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/iOS-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Android Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Android-Integration)**
