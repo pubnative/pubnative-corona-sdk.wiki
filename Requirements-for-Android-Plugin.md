@@ -15,4 +15,4 @@ android.permission.ACCESS_COARSE_LOCATION (Optional)
 ```
 
 ***
-**[<- Android Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Android-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Install PubNative Android SDK](https://github.com/pubnative/pubnative-corona-sdk/wiki/Install-PubNative-Android-SDK)**
+**[<- Android Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Android-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Integrating Android Plugin](https://github.com/pubnative/pubnative-corona-sdk/wiki/Integrating-Android-Plugin)**

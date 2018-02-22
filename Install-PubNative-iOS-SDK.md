@@ -3,4 +3,4 @@
 **Important Note:** PubNative iOS SDK supports iOS 8.0 and up. Full-featured SDK supports iOS 9.0 and up.
 
 ***
-**[<- Requirements for iOS Plugin](https://github.com/pubnative/pubnative-corona-sdk/wiki/Requirements-for-iOS-Plugin))**
+**[<- Requirements for iOS Plugin](https://github.com/pubnative/pubnative-corona-sdk/wiki/Requirements-for-iOS-Plugin)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Integrating iOS Plugin](https://github.com/pubnative/pubnative-corona-sdk/wiki/Integrating-iOS-Plugin)**
