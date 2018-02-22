@@ -68,4 +68,4 @@ setClickListener(listener)
 If you want to know when click for the Interstitial will be detected, you can use this method. **`listener`** is a function, which will be called from Interstitial Plugin.
 
 ***
-**[<- Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)**
+**[<- Corona Plugin Banner Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration)**

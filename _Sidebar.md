@@ -12,6 +12,7 @@
 * [Requirements for Android Plugin](https://github.com/pubnative/pubnative-corona-sdk/wiki/Requirements-for-Android-Plugin)
 * [Install PubNative Android SDK](https://github.com/pubnative/pubnative-corona-sdk/wiki/Install-PubNative-Android-SDK) 
 
-**Displaying ads**
+**Displaying ads in Corona**
 
-* [Corona Native Plugin Integration](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Native-Plugin-Integration)
+* [Banner](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration)
+* [Interstitial](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration)
