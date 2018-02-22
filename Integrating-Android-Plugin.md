@@ -2,8 +2,8 @@
 
 You can download already prepared JAR file, which contain plugin classes inside, from the following links:
 
-*[Banner](https://github.com/pubnative/pubnative-corona-sdk/tree/master/banner/plugins/2017.3115/android).
-*[Interstitial](https://github.com/pubnative/pubnative-corona-sdk/tree/master/interstitial/plugins/2017.3115/android)
+* [Banner](https://github.com/pubnative/pubnative-corona-sdk/tree/master/banner/plugins/2017.3115/android).
+* [Interstitial](https://github.com/pubnative/pubnative-corona-sdk/tree/master/interstitial/plugins/2017.3115/android)
 
 ## Clone module from GitHub
 
