@@ -1,7 +1,7 @@
 PubNative Android Plugin for Corona supports 2 ad formats:
 
-* [Banners](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-iOS-Plugin-Banner-Integration)  
-* [Interstitials](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-iOS-Plugin-Interstitial-Integration)
+* [Banners](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration)  
+* [Interstitials](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration))
 
 Please follow this integration guide to configure PubNative ads.
 
