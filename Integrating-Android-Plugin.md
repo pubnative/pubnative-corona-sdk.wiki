@@ -7,7 +7,7 @@ You can download already prepared JAR file, which contain plugin classes inside,
 
 ## Clone module from GitHub
 
-If you don't want to use JAR files, we already have example of Corona Application at GitHub and you can simply use it for your app. For this clone project from here](https://github.com/pubnative/pubnative-corona-sdk/tree/master/demo/android) and put it into your Corona Android app folder:
+If you don't want to use JAR files, we already have example of Corona Application at GitHub and you can simply use it for your app. For this clone project from [here](https://github.com/pubnative/pubnative-corona-sdk/tree/master/demo/android) and put it into your Corona Android app folder:
 
 ``` text
 <YOUR_CORONA_APP_PROJECT>/android/
