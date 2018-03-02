@@ -16,4 +16,4 @@
 **Displaying ads in Corona**
 
 * [Banner](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration)
-* [Interstitial](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Banner-Integration)
+* [Interstitial](https://github.com/pubnative/pubnative-corona-sdk/wiki/Corona-Plugin-Interstitial-Integration)
